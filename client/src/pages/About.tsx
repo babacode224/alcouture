@@ -11,6 +11,7 @@ export default function About() {
           <img
             src="/pictures/banner_2.webp"
             alt="About AL Couture"
+            fetchPriority="high"
             className="w-full h-full object-cover"
           />
         </div>
@@ -36,6 +37,8 @@ export default function About() {
               <img
                 src="/pictures/15.jpeg"
                 alt="Tayo Aremu"
+                loading="lazy"
+                decoding="async"
                 className="w-full h-auto rounded-3xl object-cover shadow-2xl border-2 border-border"
               />
               <div className="absolute -bottom-6 -right-6 bg-background border border-border/50 p-6 rounded-2xl shadow-xl w-64 hidden sm:block">

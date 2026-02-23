@@ -17,6 +17,8 @@ function CourseCard({ course }: { course: typeof courses[0] }) {
         <img
           src={course.image}
           alt={course.title}
+          loading="lazy"
+          decoding="async"
           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
         />
       </div>
@@ -176,6 +178,8 @@ function TestimonialsSection() {
                 <img
                   src={t.avatar}
                   alt={t.name}
+                  loading="lazy"
+                  decoding="async"
                   className="w-12 h-12 rounded-full object-cover border-2 border-primary/20"
                 />
                 <div>
@@ -309,6 +313,7 @@ function ApplicationForm() {
                   value={form.program}
                   onChange={(e) => setForm((f) => ({ ...f, program: e.target.value }))}
                   required
+                  title="Select a program"
                   className="w-full px-4 py-3 bg-white/10 border border-white/15 rounded-lg text-white text-sm focus:outline-none focus:ring-2 focus:ring-primary/50 appearance-none"
                 >
                   <option value="" className="bg-[#221d10]">Select a program...</option>
@@ -361,6 +366,7 @@ export default function Academy() {
           <img
             src="/pictures/banner_3.webp"
             alt="Fashion academy"
+            fetchPriority="high"
             className="w-full h-full object-cover"
           />
         </div>

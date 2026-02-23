@@ -18,6 +18,7 @@ function HeroSection() {
           loop
           muted
           playsInline
+          preload="auto"
           className="w-full h-full object-cover object-top"
         >
           <source src="/pictures/fashion_hero_video.mp4" type="video/mp4" />
@@ -102,6 +103,8 @@ function FeaturedCollections() {
                 <img
                   src={product.image}
                   alt={product.name}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-4">
@@ -144,7 +147,9 @@ function AcademyIntro() {
           <img
             src="/pictures/7.jpeg"
             alt="Fashion student working on patterns"
-            className="w-full h-[480px] object-cover rounded-2xl shadow-2xl"
+            loading="lazy"
+            decoding="async"
+            className="w-full h-full md:h-[480px] object-cover rounded-2xl shadow-2xl"
           />
         </div>
 

@@ -63,6 +63,7 @@ export default function Gallery() {
           <img
             src="/pictures/banner_1.webp"
             alt="Portfolio hero"
+            fetchPriority="high"
             className="w-full h-full object-cover"
           />
         </div>
@@ -139,6 +140,8 @@ export default function Gallery() {
                   <img
                     src={collection.images[0].src}
                     alt={collection.images[0].alt}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 min-h-[300px] sm:min-h-[500px]"
                   />
                 </div>
@@ -151,6 +154,8 @@ export default function Gallery() {
                     <img
                       src={img.src}
                       alt={img.alt}
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                     />
                   </div>
@@ -168,6 +173,8 @@ export default function Gallery() {
                     <img
                       src={img.src}
                       alt={img.alt}
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                     />
                   </div>
@@ -186,6 +193,8 @@ export default function Gallery() {
                       <img
                         src={img.src}
                         alt={img.alt}
+                        loading="lazy"
+                        decoding="async"
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                       />
                     </div>
@@ -226,6 +235,8 @@ export default function Gallery() {
                 <img
                   src={src}
                   alt={`Social media highlight ${i + 1}`}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
